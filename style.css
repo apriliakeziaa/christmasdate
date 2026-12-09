@@ -123,12 +123,12 @@ h1 .script{
 .card.is-live{box-shadow:0 0 0 3px rgba(166,38,57,.18),var(--shadow-lg)}
 
 .card__photo{
-  position:relative;height:clamp(190px,24vw,290px);
+  position:relative;height:clamp(140px,17vw,185px);
   background:linear-gradient(150deg,var(--ph1),var(--ph2));
   display:flex;align-items:center;justify-content:center;overflow:hidden;
 }
 .card__photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.card__photo-fallback{font-size:4.2rem;filter:drop-shadow(0 4px 12px rgba(0,0,0,.22));opacity:.92}
+.card__photo-fallback{font-size:clamp(3rem,5.6vw,4.4rem);filter:drop-shadow(0 4px 12px rgba(0,0,0,.22));opacity:.92}
 .card__photo img + .card__photo-fallback{display:none}
 .card__num{
   position:absolute;top:14px;left:16px;z-index:2;
@@ -222,7 +222,7 @@ footer{padding:40px 0 56px;text-align:center}
 
 /* ───────── responsive ───────── */
 @media (max-width:760px){
-  .card__photo{height:165px}
+  .card__photo{height:130px}
   .unit{min-width:clamp(44px,17vw,70px)}
   .sep{display:none}
   .clock{gap:10px}
