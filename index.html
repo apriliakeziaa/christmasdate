@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Countdown to Christmas · Our Line-Up</title>
+<meta name="description" content="A countdown to our Christmas date line-up.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>">
+</head>
+<body>
+
+<canvas id="snow" aria-hidden="true"></canvas>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">December 2026 · Singapore</p>
+    <h1>Countdown to <span class="script">Christmas</span></h1>
+    <p class="tagline">Four dates. One line-up. Let's go. 🎄</p>
+
+    <section class="hero-count" id="heroCount" aria-live="polite">
+      <p class="hero-count__label">Next up — <strong id="nextName">—</strong></p>
+      <div class="clock" id="heroClock">
+        <div class="unit"><span class="num" id="hD">--</span><span class="lbl">days</span></div>
+        <div class="sep">:</div>
+        <div class="unit"><span class="num" id="hH">--</span><span class="lbl">hrs</span></div>
+        <div class="sep">:</div>
+        <div class="unit"><span class="num" id="hM">--</span><span class="lbl">min</span></div>
+        <div class="sep">:</div>
+        <div class="unit"><span class="num" id="hS">--</span><span class="lbl">sec</span></div>
+      </div>
+      <p class="hero-count__sub" id="nextWhen">—</p>
+    </section>
+
+    <p class="xmas-line">🎅 Christmas Day is <strong id="xmasDays">—</strong> away</p>
+
+    <div class="progress" aria-hidden="true">
+      <div class="progress__bar"><span id="progressFill"></span></div>
+      <p class="progress__text" id="progressText">0 of 4 dates done</p>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <h2 class="section-title"><span>The Line-Up</span></h2>
+
+  <!-- ─────────────── 1 · CLOVELLY ─────────────── -->
+  <article class="card" data-when="2026-12-18T19:30:00+08:00" data-ends="2026-12-18T22:30:00+08:00" style="--accent:#c8553d">
+    <div class="card__photo" style="--ph1:#f3d9b1;--ph2:#c8553d">
+      <img src="clovelly.jpg" alt="Clovelly, Serangoon" onerror="this.remove()">
+      <span class="card__photo-fallback">🍝</span>
+      <span class="card__num">01</span>
+    </div>
+
+    <div class="card__body">
+      <div class="card__badges">
+        <span class="pill pill--date">Fri 18 Dec · 7:30pm</span>
+        <span class="pill pill--cdc">💳 CDC sponsored</span>
+        <span class="pill pill--status" data-status>—</span>
+      </div>
+
+      <h3>Clovelly</h3>
+      <p class="card__where">Café-bistro · <a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Clovelly%2C%2015-2%20Jalan%20Riang%2C%20Singapore%20358987" target="_blank" rel="noopener">15-2 Jalan Riang, Serangoon 📍</a> · nearest MRT Lorong Chuan</p>
+      <p class="card__blurb">A tucked-away, glasshouse-bright little bistro doing handmade pasta and an ocean-leaning menu. Casual, cosy, roughly <strong>$30 a head</strong>. Kicking the week off properly.</p>
+
+      <div class="mini-count" data-mini>—</div>
+
+      <details class="drawer" open>
+        <summary>🍽️ Menu — what people order</summary>
+        <ul class="menu">
+          <li><span>Crab on Crab <em>(the must-order)</em></span><b>$24.90</b></li>
+          <li><span>Spicy Garlic Prawn, pink sauce</span><b>$21.90++</b></li>
+          <li><span>Mushroom Pesto</span><b>$19.90++</b></li>
+          <li><span>Carbonara</span><b>$18.90++</b></li>
+          <li><span>Calamari Rings</span><b>$11.90</b></li>
+          <li><span>Brown Butter Waffle w/ Gelato</span><b>$13.90</b></li>
+        </ul>
+        <p class="note">Pastas are handmade — mafalde, spaghetti, linguine. All-day brunch too (the crab croissant gets a lot of love). Not halal-certified.</p>
+      </details>
+
+      <details class="drawer">
+        <summary>⭐ Reviews</summary>
+        <blockquote>"Hidden gem in Serangoon — handcrafted pastas and ocean-inspired dishes in a bright glasshouse-style space."</blockquote>
+        <p class="src">— <a href="https://confirmgood.com/post/clovelly-serangoon" target="_blank" rel="noopener">Confirm Good</a></p>
+        <blockquote>"Crab on Crab is a must-order." Menu splits into handmade pastas, appetisers, brunch, mains and sweets.</blockquote>
+        <p class="src">— <a href="https://burpple.com/clovelly" target="_blank" rel="noopener">Burpple</a> · <a href="https://eatbook.sg/clovelly-cafe/" target="_blank" rel="noopener">Eatbook</a></p>
+        <p class="note">One reviewer found a sauce a bit thin, and the walk from the MRT long — but worth it.</p>
+      </details>
+
+      <p class="card__cta">📞 8835 8987 · Tue–Sun, 11:30am–9:30pm <span class="verify">(worth a quick call to confirm)</span></p>
+    </div>
+  </article>
+
+  <!-- ─────────────── 2 · FLOWER DOME ─────────────── -->
+  <article class="card" data-when="2026-12-20T16:00:00+08:00" data-ends="2026-12-20T19:00:00+08:00" style="--accent:#2f7d5f">
+    <div class="card__photo" style="--ph1:#d8ecd6;--ph2:#2f7d5f">
+      <img src="Christmas-Train-Show-2.jpg" alt="Christmas train show at the Flower Dome, Gardens by the Bay" onerror="this.remove()">
+      <span class="card__photo-fallback">🌷</span>
+      <span class="card__num">02</span>
+    </div>
+
+    <div class="card__body">
+      <div class="card__badges">
+        <span class="pill pill--date">Sun 20 Dec · 4:00pm</span>
+        <span class="pill pill--status" data-status>—</span>
+      </div>
+
+      <h3>Flower Dome</h3>
+      <p class="card__where">Gardens by the Bay · 18 Marina Gardens Drive</p>
+      <p class="card__blurb">Church first, then the cool dome at four. 23°C indoors, zero sweat, maximum photos. The one non-food date of the line-up — so bring the camera, not the appetite.</p>
+
+      <div class="mini-count" data-mini>—</div>
+
+      <details class="drawer" open>
+        <summary>🌸 What's on</summary>
+        <ul class="menu menu--plain">
+          <li><span>The Flower Field — December display</span><b>festive</b></li>
+          <li><span>Baobabs &amp; Bottle Trees</span><b>·</b></li>
+          <li><span>Olive Grove</span><b>·</b></li>
+          <li><span>Succulent Garden</span><b>·</b></li>
+          <li><span>Mediterranean Garden</span><b>·</b></li>
+        </ul>
+        <p class="note">December in the Flower Field is usually the festive <em>Poinsettia Wishes</em> display — check <a href="https://www.gardensbythebay.com.sg" target="_blank" rel="noopener">gardensbythebay.com.sg</a> for this year's line-up and ticket prices before we go.</p>
+      </details>
+
+      <details class="drawer">
+        <summary>⭐ Review</summary>
+        <blockquote class="blank">Ours to write. 📸</blockquote>
+        <p class="note">Rate it after — add it right here in the HTML.</p>
+      </details>
+
+      <p class="card__cta">🎟️ Ticketed — book online ahead of Sunday.</p>
+    </div>
+  </article>
+
+  <!-- ─────────────── 3 · HOME COOKING ─────────────── -->
+  <article class="card" data-when="2026-12-21T19:00:00+08:00" data-ends="2026-12-21T22:00:00+08:00" style="--accent:#9c6644">
+    <div class="card__photo" style="--ph1:#f7e3c8;--ph2:#9c6644">
+      <img src="home.jpg" alt="Dinner at home" onerror="this.remove()">
+      <span class="card__photo-fallback">🍳</span>
+      <span class="card__num">03</span>
+    </div>
+
+    <div class="card__body">
+      <div class="card__badges">
+        <span class="pill pill--date">Mon 21 Dec · dinner</span>
+        <span class="pill pill--cdc">💳 CDC sponsored</span>
+        <span class="pill pill--status" data-status>—</span>
+      </div>
+
+      <h3>Dinner at Home</h3>
+      <p class="card__where">Our kitchen · apron required</p>
+      <p class="card__blurb">No reservation, no queue, no service charge. Just the two of us, one playlist, and whatever we're brave enough to attempt. CDC vouchers go on the groceries.</p>
+
+      <div class="mini-count" data-mini>—</div>
+
+      <details class="drawer" open>
+        <summary>🍽️ Menu — to be decided together</summary>
+        <ul class="menu menu--plain">
+          <li><span>Starter</span><b class="tbd">tbd</b></li>
+          <li><span>Main</span><b class="tbd">tbd</b></li>
+          <li><span>Sides</span><b class="tbd">tbd</b></li>
+          <li><span>Dessert</span><b class="tbd">tbd</b></li>
+          <li><span>Drinks</span><b class="tbd">tbd</b></li>
+        </ul>
+        <p class="note">Fill these in once we've agreed. Grocery run on the Sunday or Monday morning.</p>
+      </details>
+
+      <details class="drawer">
+        <summary>⭐ Review</summary>
+        <blockquote class="blank">Pending — and we're the only critics that count. 👨‍🍳👩‍🍳</blockquote>
+      </details>
+
+      <p class="card__cta">🛒 CDC vouchers → supermarket run.</p>
+    </div>
+  </article>
+
+  <!-- ─────────────── 4 · LE PETIT PARIS ─────────────── -->
+  <article class="card card--finale" data-when="2026-12-23T19:30:00+08:00" data-ends="2026-12-23T22:30:00+08:00" style="--accent:#1f4e79">
+    <div class="card__photo" style="--ph1:#dfe7f2;--ph2:#1f4e79">
+      <img src="images.jpeg" alt="Le Petit Paris" onerror="this.remove()">
+      <span class="card__photo-fallback">🥖</span>
+      <span class="card__num">04</span>
+    </div>
+
+    <div class="card__body">
+      <div class="card__badges">
+        <span class="pill pill--date">Wed 23 Dec · 7:30pm</span>
+        <span class="pill pill--cdc">💳 CDC sponsored</span>
+        <span class="pill pill--finale">🎄 Christmas dinner</span>
+        <span class="pill pill--status" data-status>—</span>
+      </div>
+
+      <h3>Le Petit Paris</h3>
+      <p class="card__where">French bistro · <a class="maplink" href="https://www.google.com/maps/search/?api=1&amp;query=Le%20Petit%20Paris%2C%2015%20Swan%20Lake%20Avenue%2C%20Singapore" target="_blank" rel="noopener">15 Swan Lake Avenue, Opera Estate 📍</a></p>
+      <p class="card__blurb">The finale. A little French bistro hidden in a residential estate — the proper sit-down, dress-a-bit-nicer Christmas dinner to close the line-up. Rated <strong>4.6/5</strong> across 80 reviews on Chope.</p>
+
+      <div class="mini-count" data-mini>—</div>
+
+      <details class="drawer" open>
+        <summary>🍽️ Menu — known highlights</summary>
+        <ul class="menu">
+          <li><span>French Onion Soup <em>(served as two halves, to share)</em></span><b>~$16</b></li>
+          <li><span>Thick fries with Emmental</span><b>$12</b></li>
+          <li><span>Penne, chicken thigh medallion</span><b>·</b></li>
+          <li><span>Penne, fresh cherry tomato sauce</span><b>·</b></li>
+          <li><span>Egg Benedict with salmon</span><b>·</b></li>
+          <li><span>Brioche Egg Benedict</span><b>·</b></li>
+        </ul>
+        <p class="note">These come from the regular and delivery menus. A <strong>festive set menu is likely for 23 Dec</strong> — ask when we book, then drop it in here.</p>
+      </details>
+
+      <details class="drawer">
+        <summary>⭐ Reviews</summary>
+        <blockquote>4.6 ★ from 80 reviews. Highlights listed as the penne with chicken thigh medallion and the brioche egg benedict.</blockquote>
+        <p class="src">— <a href="https://www.chope.co/singapore-restaurants/restaurant/le-petit-paris" target="_blank" rel="noopener">Chope</a></p>
+        <blockquote>"A French onion soup served as two half portions for sharing" — a neighbourhood bistro at the upper end for price.</blockquote>
+        <p class="src">— <a href="https://ordinarypatrons.com/2025/01/08/le-petit-paris-at-swan-lake-avenue/" target="_blank" rel="noopener">Ordinary Patrons</a> · <a href="https://burpple.com/le-petit-paris" target="_blank" rel="noopener">Burpple</a></p>
+      </details>
+
+      <p class="card__cta">📅 Book early — 23 Dec fills up. <span class="verify">Reservations by phone/message.</span></p>
+    </div>
+  </article>
+
+  <section class="outro">
+    <h2>…and then it's Christmas 🎄</h2>
+    <p>Four dates, one dome, one kitchen, and a very good excuse to eat pasta on a Friday.</p>
+  </section>
+</main>
+
+<footer class="wrap">
+  <p class="foot-note"><strong>Heads up:</strong> menus, prices and opening hours are gathered from food blogs and listing sites and may be out of date — worth confirming with each place before we go. Le Petit Paris is on <strong>Swan Lake Avenue (Opera Estate)</strong>, not Duxton.</p>
+  <p class="foot-src">Sources: <a href="https://eatbook.sg/clovelly-cafe/" target="_blank" rel="noopener">Eatbook</a> ·
+    <a href="https://burpple.com/clovelly" target="_blank" rel="noopener">Burpple</a> ·
+    <a href="https://confirmgood.com/post/clovelly-serangoon" target="_blank" rel="noopener">Confirm Good</a> ·
+    <a href="https://www.chope.co/singapore-restaurants/restaurant/le-petit-paris" target="_blank" rel="noopener">Chope</a> ·
+    <a href="https://ordinarypatrons.com/2025/01/08/le-petit-paris-at-swan-lake-avenue/" target="_blank" rel="noopener">Ordinary Patrons</a> ·
+    <a href="https://www.foodpanda.sg/restaurant/bdob/le-petit-paris-swan-lake-avenue" target="_blank" rel="noopener">foodpanda</a></p>
+  <p class="foot-made">Made with 🎄 · all times Singapore time</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
